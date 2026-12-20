@@ -1,0 +1,85 @@
+:root {
+  /* Colour. Cool steel surfaces, deep slate ink, one action green.
+     Temperature colours appear only where they carry meaning. */
+  --ink: #12272b;
+  --ink-2: #1a3539;
+  --ink-3: #25464b;
+  --text: #1a2c2f;
+  --muted: #536568;
+  --bg: #f2f5f4;
+  --surface: #ffffff;
+  --surface-2: #f7f9f8;
+  --line: #dbe2e0;
+  --line-strong: #b2bfbd;
+
+  --pass: #0b6e4f;
+  --pass-hover: #085640;
+  --pass-tint: #e1f2ea;
+  --pass-on-dark: #4fd6a2;
+
+  --danger: #b42318;
+  --danger-tint: #fbeae8;
+  --warn-text: #8a5200;
+  --warn-tint: #fdf3df;
+  --info-text: #1f5fa8;
+  --info-tint: #e6eff9;
+  --focus: #1f5fa8;
+
+  --on-dark: #eaf3f0;
+  --on-dark-muted: #a3bab5;
+  --on-dark-line: rgba(255, 255, 255, 0.14);
+
+  --t-freeze: #2a5799;
+  --t-frozen: #6d94c9;
+  --t-chill: #2f7dd1;
+  --t-danger: #cf3a30;
+  --t-hot: #e09a20;
+  --t-cook: #1f9e6b;
+
+  /* Elevation: hairline first, shadow only for things that float. */
+  --shadow-1: 0 1px 2px rgba(18, 39, 43, 0.06);
+  --shadow-2: 0 2px 6px rgba(18, 39, 43, 0.05), 0 14px 32px -12px rgba(18, 39, 43, 0.24);
+  --shadow-3: 0 30px 70px -24px rgba(18, 39, 43, 0.42);
+
+  /* Space: 4pt rhythm */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 72px;
+  --s-9: 112px;
+
+  /* Radius by hierarchy: controls < frames < panels < dialogs */
+  --r-control: 8px;
+  --r-frame: 12px;
+  --r-panel: 18px;
+  --r-dialog: 20px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --d-1: 120ms;
+  --d-2: 200ms;
+  --d-3: 320ms;
+  --d-4: 560ms;
+
+  /* Type */
+  --font: 'Schibsted Grotesk Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --t-xs: 0.8125rem;
+  --t-small: 0.875rem;
+  --t-body: 1.0625rem;
+  --t-lede: clamp(1.0625rem, 0.98rem + 0.4vw, 1.3125rem);
+  --t-h3: 1.25rem;
+  --t-h2: clamp(1.75rem, 1.3rem + 1.6vw, 2.75rem);
+  --t-h1: clamp(2.25rem, 1.5rem + 2.6vw, 3.5rem);
+  --t-display: clamp(2.75rem, 1.4rem + 4.6vw, 5.25rem);
+
+  --wrap: 1240px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --header-h: 72px;
+}

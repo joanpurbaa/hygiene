@@ -1,0 +1,10 @@
+@media print {
+  @page { size: A4 landscape; margin: 10mm; }
+  body { background: #fff; }
+  .site-header, .site-footer, .skip-link, .no-print { display: none !important; }
+  .section, .section--tight { padding: 0; }
+  .wrap { max-width: none; padding: 0; }
+  .certificate { border: 0; max-width: none; width: 100%; aspect-ratio: auto; height: 185mm; }
+  .certificate-inner { height: 100%; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

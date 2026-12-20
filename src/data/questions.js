@@ -1,0 +1,20 @@
+// Sample question bank. The live test has 30 questions; this prototype uses 15 to show the flow.
+// moduleSlug links a wrong answer back to the lesson that teaches it.
+
+export const QUESTIONS = [
+  { q: 'What is the legal maximum temperature for chilled food in England?', options: ['3\u00b0C', '5\u00b0C', '8\u00b0C', '12\u00b0C'], answer: 2, moduleSlug: 'temperature-control', why: '8\u00b0C or below is the legal limit. 5\u00b0C is the advised fridge setting.' },
+  { q: 'Which cooking combination is safe at the centre of the food?', options: ['63\u00b0C for 2 minutes', '70\u00b0C for 2 minutes', '50\u00b0C for 10 minutes', '70\u00b0C for 2 seconds'], answer: 1, moduleSlug: 'temperature-control', why: '70\u00b0C for 2 minutes, or an equivalent such as 75\u00b0C for 30 seconds.' },
+  { q: 'Where should raw meat be stored in a fridge?', options: ['Top shelf', 'Bottom shelf', 'The door', 'Next to cooked food'], answer: 1, moduleSlug: 'safe-food-preparation', why: 'On the bottom shelf, so it cannot drip onto food below.' },
+  { q: 'You have had diarrhoea. When can you return to handling food?', options: ['When you feel better', 'After 12 hours without symptoms', 'After 48 hours without symptoms', 'After one shift off'], answer: 2, moduleSlug: 'handwashing-and-fitness-to-work', why: 'Stay off work until you have had no symptoms for 48 hours.' },
+  { q: 'Which is the most common cause of food poisoning in the UK?', options: ['Listeria', 'Campylobacter', 'Bacillus cereus', 'Clostridium'], answer: 1, moduleSlug: 'food-poisoning-bacteria', why: 'Campylobacter, mostly from raw poultry.' },
+  { q: 'What is the danger zone for food temperature?', options: ['-18\u00b0C to 0\u00b0C', '0\u00b0C to 8\u00b0C', '8\u00b0C to 63\u00b0C', '63\u00b0C to 100\u00b0C'], answer: 2, moduleSlug: 'temperature-control', why: 'Bacteria multiply fastest between 8\u00b0C and 63\u00b0C.' },
+  { q: 'What does FIFO stand for?', options: ['First in, first out', 'Fresh in, fresh out', 'Fridge in, freezer out', 'Food in, food off'], answer: 0, moduleSlug: 'fifo-and-date-labels', why: 'Use the oldest stock first.' },
+  { q: 'What must you do before disinfecting a surface?', options: ['Nothing', 'Clean it first', 'Dry it with a cloth', 'Cover it'], answer: 1, moduleSlug: 'cleaning-schedules', why: 'Clean to remove dirt, then disinfect to kill microbes.' },
+  { q: 'How many allergens must be declared in the UK?', options: ['8', '12', '14', '20'], answer: 2, moduleSlug: 'the-14-allergens', why: 'There are 14.' },
+  { q: 'Why are kitchen plasters blue?', options: ['They cost less', 'They are easy to spot in food', 'They stick better', 'The law says so'], answer: 1, moduleSlug: 'food-contamination', why: 'Blue is rare in food, so a lost plaster stands out.' },
+  { q: 'Which is a critical control point when cooking chicken?', options: ['Choosing the menu', 'Reaching the correct core temperature', 'Naming the dish', 'Washing the apron'], answer: 1, moduleSlug: 'haccp-7-principles', why: 'Cooking to a safe core temperature controls the hazard.' },
+  { q: 'How long before trading must a food business register with its council?', options: ['On opening day', '7 days', '28 days', '6 months'], answer: 2, moduleSlug: 'uk-food-safety-law', why: 'At least 28 days before. Registration is free.' },
+  { q: 'A chilled delivery measures 12\u00b0C. What should you do?', options: ['Accept and refrigerate', 'Reject it and record why', 'Cook it today', 'Freeze it'], answer: 1, moduleSlug: 'delivery-checks', why: 'It is above 8\u00b0C, so reject and record.' },
+  { q: 'What is cross-contamination?', options: ['Cooking food twice', 'Moving harmful microbes from one food or surface to another', 'Mixing two sauces', 'Freezing and thawing'], answer: 1, moduleSlug: 'food-contamination', why: 'For example from raw chicken to a salad, by hands, boards or knives.' },
+  { q: 'You find droppings in a dry store. What should you do?', options: ['Sweep and say nothing', 'Report it straight away', 'Wait and watch', 'Move the stock'], answer: 1, moduleSlug: 'pest-control-and-waste', why: 'Report any sign of pests straight away.' },
+]
